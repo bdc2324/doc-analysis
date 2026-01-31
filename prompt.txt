@@ -1,0 +1,13 @@
+help me create an basic react app with the following flow:  
+1. a user will upload a file, which will then send the file to s3.  
+2. When a file lands in that bucket, it will trigger a python lambda function.   
+3. The lambda function will extract the text from the file with textract  
+4. Bedrock will perform an analysis on the text as directed by a system prompt 
+5. The results will be returned to the user on a new page of the react app when the analysis is complete  
+Keep the Ui very basic and white colored, with minimal text on the page except for a title and upload feature
+Keep everything very modular and with explicit but simple implementation instructions 
+Also give me a requirements file for a venv if necessary
+Make sure there are explicit instructions on how to implement the lambda function via the aws console, and get all the necessary requirements in the lambda.
+Also include lists of what iam permissions iam need for each service and setting that up via console
+Right now the app is just going to be a demo version that I run locally
+Condense all materials and DRY
