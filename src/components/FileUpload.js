@@ -51,7 +51,7 @@ function FileUpload({ onAnalysisStart, onAnalysisComplete, isLoading }) {
             id="file-input"
             onChange={handleFileSelect}
             disabled={isLoading}
-            accept=".pdf,.txt,.docx"
+            accept=".pdf,.txt,.docx,.png"
           />
           <label htmlFor="file-input" className="file-label">
             {selectedFile ? selectedFile.name : 'Choose a file'}
